@@ -31,7 +31,7 @@ PIVOT_N = {"4H": 6, "1D": 4}   # a swing high/low must be the extreme of this ma
                                # candles on EACH side (6 x 4H = one day each side)
 MIN_LEG_ATR = 6.0        # ignore legs smaller than this many ATRs (all alerts)
 MAX_LEG_AGE = {"4H": 200, "1D": 120}   # ignore legs whose end is older (candles)
-KILL_LEVEL = 0.886       # setup is dead once a candle CLOSES beyond this level
+KILL_LEVEL = 0.786       # setup is dead once a candle CLOSES beyond this level
 SEND_TOUCH = True        # notification 1: every zone touch (plain, like before)
 COMBO_ONLY_STRONG = False  # True = notification 2 only when EMA sits in the zone
 PRIO_TOUCH, PRIO_SETUP, PRIO_STRONG = "3", "4", "5"   # ntfy priority (1-5)
